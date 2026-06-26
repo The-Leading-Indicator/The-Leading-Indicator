@@ -1,16 +1,15 @@
-## Hi there 👋
+# The Leading Indicator
 
-<!--
-**The-Leading-Indicator/The-Leading-Indicator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Research, writing, tools, and experiments at the intersection of law, markets, language, and strategy.
 
-Here are some ideas to get you started:
+## Current Work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Legal language and strategic jurisprudence
+- Market structure and leading-indicator research
+- Creative systems, symbolic models, and applied AI workflows
+
+## Links
+
+- Blog: https://leadingindicator.blog
+- YouTube: https://youtube.com/@LeadingIndicator
+- TradingView: https://www.tradingview.com/u/TheLeadingIndicator/#published-scripts
